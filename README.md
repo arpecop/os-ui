@@ -2,6 +2,8 @@
 
 A classic Mac OS-styled window manager that runs entirely in a terminal. Each window hosts a real PTY (via `node-pty`) under `blessed.terminal`, wrapped in Mac-OS chrome — title-bar stripes, close/minimize boxes, an apple menu, and a dock for minimized windows.
 
+![os-ui screenshot](screenshot.png)
+
 ## Requirements
 
 - Node.js 18+
