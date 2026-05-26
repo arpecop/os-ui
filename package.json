@@ -1,0 +1,21 @@
+{
+  "name": "os-ui",
+  "version": "0.1.0",
+  "description": "Classic Mac OS-styled terminal window manager built on blessed + node-pty",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node -c index.js",
+    "build-sprites": "node generate-sprites.js"
+  },
+  "keywords": ["tui", "blessed", "mac-os", "window-manager", "terminal"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "node-pty": "^1.1.0",
+    "pngjs": "^7.0.0",
+    "term.js": "^0.0.7"
+  }
+}

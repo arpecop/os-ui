@@ -1,0 +1,29 @@
+{
+  "menus": [
+    {
+      "label": "File",
+      "items": [
+        { "label": "New Shell",     "action": "spawn", "cmd": "bash", "title": "Shell", "x": 30, "y": 8, "width": 80, "height": 22 },
+        { "label": "Quit",          "action": "quit" }
+      ]
+    },
+    {
+      "label": "View",
+      "items": [
+        { "label": "Minimize All",  "action": "minimize-all" }
+      ]
+    },
+    {
+      "label": "Special",
+      "items": [
+        { "label": "About this Mac", "action": "about" }
+      ]
+    }
+  ],
+  "windows": [
+    { "title": "Processes", "cmd": "htop",    "x": 2,   "y": 2,  "width": 100, "height": 28 },
+    { "title": "Files",     "cmd": "ls -lah", "x": 106, "y": 2,  "width": 60,  "height": 22, "destroy": true },
+    { "title": "Disk",      "cmd": "df -h",   "x": 106, "y": 26, "width": 60,  "height": 12, "destroy": true },
+    { "title": "Shell",     "cmd": "bash",    "x": 30,  "y": 32, "width": 100, "height": 12 }
+  ]
+}
